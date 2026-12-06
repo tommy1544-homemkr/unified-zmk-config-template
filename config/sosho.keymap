@@ -144,7 +144,9 @@
 
             //左エンコーダ=縦スクロール（Cygnusと同じ）、右エンコーダ=横スクロール
 
-            sensor-bindings = <&ec_ms_l SCRL_DOWN SCRL_UP &ec_ms_r SCRL_LEFT SCRL_RIGHT>;
+            sensor-bindings =
+                <&ec_ms_l SCRL_DOWN SCRL_UP>,
+                <&inc_dec_kp C_VOLUME_UP C_VOLUME_DOWN>;
         };
 
         //1
